@@ -1,17 +1,17 @@
 | 아이콘 | 코드 | 설명 | 원문 |
 | --- | --- | --- | --- |
-| 🎉 | \:tada\: | 프로젝트 시작 | Begin a project |
-| ✨ | \:sparkles\: | 새 기능 | Introduce new features |
-| ⚡️ | \:zap\: | 성능 개선 | Improve performance |
-| 📝 | \:memo\: | 문서 추가/문서 수정 | Add or update documentation |
-| 🔥 | \:fire\: | 코드/파일 삭제 | Remove code or files |
-| 🐛 | \:bug\: | 버그 수정 | Fix a bug |
-| ♻️ | \:recycle\: | 코드 리팩토링 | Refactor code |
-| ➕ | \:heavy_plus_sign\: | 의존성 추가 | Add a dependency |
-| ➖ | \:heavy_minus_sign\: | 의존성 제거 | Remove a dependency |
-| 🔀  | \:twisted_rightwards_arrows\: | 브랜치 합병 | Merge branches |
-| 🙈 | \:see_no_evil\: | .gitignore 추가/수정 | Add or update a .gitignore file |
-| 🚚 | \:truck\: | 리소스 이동, 이름 변경 | Move or rename resources |
+| 🎉 | ":tada:" | 프로젝트 시작 | Begin a project |
+| ✨ | ":sparkles:" | 새 기능 | Introduce new features |
+| ⚡️ | ":zap:" | 성능 개선 | Improve performance |
+| 📝 | ":memo:" | 문서 추가/문서 수정 | Add or update documentation |
+| 🔥 | ":fire:" | 코드/파일 삭제 | Remove code or files |
+| 🐛 | ":bug:" | 버그 수정 | Fix a bug |
+| ♻️ | ":recycle:" | 코드 리팩토링 | Refactor code |
+| ➕ | ":heavy_plus_sign:" | 의존성 추가 | Add a dependency |
+| ➖ | ":heavy_minus_sign:" | 의존성 제거 | Remove a dependency |
+| 🔀  | ":twisted_rightwards_arrows:" | 브랜치 합병 | Merge branches |
+| 🙈 | ":see_no_evil:" | .gitignore 추가/수정 | Add or update a .gitignore file |
+| 🚚 | ":truck:" | 리소스 이동, 이름 변경 | Move or rename resources |
 
 # Commit
 
